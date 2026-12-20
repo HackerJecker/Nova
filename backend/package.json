@@ -13,7 +13,7 @@
     "dry-run": "npm run sync:ui && wrangler deploy --dry-run --outdir dist-check"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20260101",
+    "@cloudflare/workers-types": "^5.20261216",
     "typescript": "^5.7.0",
     "vitest": "^3.0.0",
     "wrangler": "^4.0.0"
