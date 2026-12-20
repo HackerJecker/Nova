@@ -46,7 +46,7 @@ jobs:
         working-directory: backend
 
       - name: Upload build output (worker bundle + website)
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: nova-build-output
           path: |
@@ -74,7 +74,7 @@ jobs:
         working-directory: core
 
       - name: Upload core libraries
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: nova-core-libs
           path: |
@@ -106,7 +106,7 @@ jobs:
         working-directory: clients/desktop/src-tauri
 
       - name: Upload desktop binary
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: nova-desktop-binary
           path: clients/desktop/src-tauri/target/release/nova-desktop
@@ -131,7 +131,7 @@ jobs:
         working-directory: clients/mobile
 
       - name: Upload debug APK
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: nova-mobile-apk
           path: clients/mobile/app/build/outputs/apk/debug/*.apk
